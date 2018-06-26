@@ -1,1 +1,2 @@
-Welcome to the won-s_summary wiki!
+**WON님의 교시 내용**
+pdf file의 내부단어중 가장 높은 단어를 찾아내라!!
